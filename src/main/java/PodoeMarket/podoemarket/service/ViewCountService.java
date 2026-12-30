@@ -69,7 +69,7 @@ public class ViewCountService {
         return base + delta;
     }
 
-    // 1시간마다 Redis에서 MySQL에 백업
+    // 1분마다 Redis에서 MySQL에 백업
     @Scheduled(cron = "0 * * * * *")
     @Transactional
     public void flushDeltaToDB() {
